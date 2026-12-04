@@ -1,3 +1,5 @@
+Clarence Coen T. So
+
 # Debug Mode
 <img width="1412" height="531" alt="Screenshot 2026-12-04 220807" src="https://github.com/user-attachments/assets/8a652cc5-c7ed-43cf-97cf-5ed6e7a737d0" />
 
